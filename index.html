@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Nana ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <main class="container">
+        <!-- Section 1: The Blooming Rose -->
+        <section id="rose-section" class="active">
+            <div class="glass-card">
+                <div class="rose-container">
+                    <svg class="rose" viewBox="0 0 100 100">
+                        <path class="stem" d="M50,95 Q50,70 50,45" fill="none" stroke="#2e7d32" stroke-width="2" />
+                        <path class="leaf leaf-left" d="M50,80 Q35,75 40,65 Q50,70 50,80" fill="#4caf50" />
+                        <path class="leaf leaf-right" d="M50,75 Q65,70 60,60 Q50,65 50,75" fill="#4caf50" />
+                        <g class="flower">
+                            <path class="petal petal-1" d="M50,45 Q30,45 30,25 Q50,15 70,25 Q70,45 50,45" fill="#e91e63" />
+                            <path class="petal petal-2" d="M50,45 Q35,40 40,20 Q50,10 60,20 Q65,40 50,45" fill="#f06292" />
+                            <path class="petal petal-3" d="M50,40 Q45,35 45,25 Q50,20 55,25 Q55,35 50,40" fill="#d81b60" />
+                        </g>
+                    </svg>
+                </div>
+                <h1 class="title">For You, Nana</h1>
+                <button id="open-btn" class="btn primary">Open My Heart</button>
+            </div>
+        </section>
+
+        <!-- Section 2: The Letter -->
+        <section id="letter-section">
+            <div class="glass-card letter-card">
+                <div class="typewriter-container">
+                    <p id="personal-message"></p>
+                </div>
+                <button id="next-btn" class="btn secondary hidden">Wait, there's more...</button>
+            </div>
+        </section>
+
+        <!-- Section 3: The Big Question -->
+        <section id="question-section">
+            <div class="glass-card question-card">
+                <h2 class="question-title">Nana, will you be my Valentine?</h2>
+                <div class="actions">
+                    <button id="yes-btn" class="btn primary large">YES! ❤️</button>
+                    <button id="no-btn" class="btn outline">No</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Success Celebration -->
+        <section id="success-section">
+            <div class="glass-card success-card">
+                <div class="celebration-content">
+                    <h1 class="reveal-text">I Knew You'd Say Yes!</h1>
+                    <p>I love you more than words can say. Forever & Always. ❤️</p>
+                    <div class="heart-explosion"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
