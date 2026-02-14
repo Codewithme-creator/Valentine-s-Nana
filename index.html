@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,15 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet">
+    <script src="https://www.youtube.com/iframe_api"></script>
 </head>
-<body>
-    <div id="particles-js"></div>
-    
+
+<body class="dynamic-bg">
+    <div id="player" style="position: absolute; top: -1000px; left: -1000px;"></div> <!-- Hidden player -->
+
     <main class="container">
         <!-- Section 1: The Blooming Rose -->
         <section id="rose-section" class="active">
@@ -22,9 +27,12 @@
                         <path class="leaf leaf-left" d="M50,80 Q35,75 40,65 Q50,70 50,80" fill="#4caf50" />
                         <path class="leaf leaf-right" d="M50,75 Q65,70 60,60 Q50,65 50,75" fill="#4caf50" />
                         <g class="flower">
-                            <path class="petal petal-1" d="M50,45 Q30,45 30,25 Q50,15 70,25 Q70,45 50,45" fill="#e91e63" />
-                            <path class="petal petal-2" d="M50,45 Q35,40 40,20 Q50,10 60,20 Q65,40 50,45" fill="#f06292" />
-                            <path class="petal petal-3" d="M50,40 Q45,35 45,25 Q50,20 55,25 Q55,35 50,40" fill="#d81b60" />
+                            <path class="petal petal-1" d="M50,45 Q30,45 30,25 Q50,15 70,25 Q70,45 50,45"
+                                fill="#e91e63" />
+                            <path class="petal petal-2" d="M50,45 Q35,40 40,20 Q50,10 60,20 Q65,40 50,45"
+                                fill="#f06292" />
+                            <path class="petal petal-3" d="M50,40 Q45,35 45,25 Q50,20 55,25 Q55,35 50,40"
+                                fill="#d81b60" />
                         </g>
                     </svg>
                 </div>
@@ -68,4 +76,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>

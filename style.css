@@ -17,65 +17,52 @@
 
 body {
     font-family: 'Montserrat', sans-serif;
-    background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 50%, #f48fb1 100%);
+    background: linear-gradient(-45deg, #fce4ec, #f8bbd0, #fce4ec, #f48fb1);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    place-items: center;
     overflow: hidden;
     color: var(--text-dark);
 }
 
-#particles-js {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    z-index: 1;
-}
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
 
-.container {
-    position: relative;
-    z-index: 2;
-    width: 90%;
-    max-width: 500px;
-    height: 80vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
+    50% {
+        background-position: 100% 50%;
+    }
 
-section {
-    position: absolute;
-    width: 100%;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(20px);
-    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-section.active {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
+    100% {
+        background-position: 0% 50%;
+    }
 }
 
 .glass-card {
-    background: var(--glass-bg);
-    backdrop-filter: blur(var(--blur));
-    -webkit-backdrop-filter: blur(var(--blur));
-    border: 1px solid var(--glass-border);
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
     border-radius: 30px;
-    padding: 40px;
+    padding: 50px;
     text-align: center;
-    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+    box-shadow: 0 10px 40px rgba(233, 30, 99, 0.15);
+    transition: transform 0.5s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
 }
 
 .title {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.5rem;
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5rem;
     margin: 20px 0;
     color: var(--primary);
-    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-shadow: 2px 2px 10px rgba(233, 30, 99, 0.2);
 }
 
 .btn {
@@ -138,16 +125,29 @@ section.active {
     transform-origin: center;
 }
 
-.active .petal-1 { animation: bloom 1s 1.5s forwards ease-out; }
-.active .petal-2 { animation: bloom 1s 1.8s forwards ease-out; }
-.active .petal-3 { animation: bloom 1s 2.1s forwards ease-out; }
+.active .petal-1 {
+    animation: bloom 1s 1.5s forwards ease-out;
+}
+
+.active .petal-2 {
+    animation: bloom 1s 1.8s forwards ease-out;
+}
+
+.active .petal-3 {
+    animation: bloom 1s 2.1s forwards ease-out;
+}
 
 @keyframes grow-stem {
-    to { stroke-dashoffset: 0; }
+    to {
+        stroke-dashoffset: 0;
+    }
 }
 
 @keyframes bloom {
-    to { opacity: 1; transform: scale(1); }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 /* Typewriter */
@@ -170,10 +170,38 @@ section.active {
 }
 
 @keyframes blink {
-    50% { opacity: 0; }
+    50% {
+        opacity: 0;
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 500px;
 }
 
 /* Floating Hearts Background Overlay Effect */
+section {
+    width: 100%;
+    opacity: 0;
+    display: none;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    z-index: 10;
+}
+
+section.active {
+    opacity: 1;
+    display: block;
+    transform: translateY(0);
+}
+
+#rose-section {
+    display: block;
+}
+
 .floating-heart {
     position: absolute;
     color: var(--primary);
@@ -183,8 +211,15 @@ section.active {
 }
 
 @keyframes float {
-    0% { transform: translateY(110vh) scale(0) rotate(0deg); opacity: 1; }
-    100% { transform: translateY(-10vh) scale(1.5) rotate(360deg); opacity: 0; }
+    0% {
+        transform: translateY(110vh) scale(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-10vh) scale(1.5) rotate(360deg);
+        opacity: 0;
+    }
 }
 
 /* Buttons for Question */
